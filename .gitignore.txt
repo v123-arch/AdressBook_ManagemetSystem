@@ -1,0 +1,19 @@
+# VS 生成的缓存文件
+.vs/
+*.vsidx
+*.suo
+*.user
+*.vcxproj.user
+
+# 编译生成的文件
+Debug/
+Release/
+x64/
+*.log
+*.tlog
+*.obj
+*.pdb
+*.exe
+*.ilk
+*.lastbuildstate
+*.cache
